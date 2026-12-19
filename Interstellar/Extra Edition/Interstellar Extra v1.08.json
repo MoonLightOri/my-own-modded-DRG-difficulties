@@ -2,7 +2,7 @@
   "Name": "Interstellar EXTRA v1.08",
   "Description": "REQUIRES CD2 beta update 17 (updated), MEV v5.4, DEA b02.1+ AND EEE 1.5.4 (new). Recommended VEA. Interstellar, shortened as IS, is a spin off of FC_b23 with some interesting twists on modded enemies. This is the EXTRA version which is based off Plus edition include changes to make this difficulty even more harder.
     V1.08:
-  - Refinery and Deep Scan wave timer have been increased slightly. To compensate for that, wave difficulty is slightly higher.
+  - Refinery and Deep Scan wave timers have been increased slightly. To compensate for that, EnemyNormalWaveDifficulty is slightly higher.
   - Optimized some of the code.
   - Banned High Gravity & Unidentified Mystery warnings.
   ",
