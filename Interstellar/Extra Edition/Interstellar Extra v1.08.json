@@ -2,7 +2,7 @@
   "Name": "Interstellar EXTRA v1.08",
   "Description": "REQUIRES CD2 beta update 17 (updated), MEV v5.4, DEA b02.1+ AND EEE 1.5.4 (new). Recommended VEA. Interstellar, shortened as IS, is a spin off of FC_b23 with some interesting twists on modded enemies. This is the EXTRA version which is based off Plus edition include changes to make this difficulty even more harder.
     V1.08:
-  - Refinery and Deep Scan wave timers have been increased slightly. To compensate for that, EnemyNormalWaveDifficulty is slightly higher.
+  - Refinery, Deep Scan, Heavy Extraction wave timers have been increased slightly. To compensate for that, EnemyNormalWaveDifficulty is increased by 15%.
   - Optimized some of the code.
   - Banned High Gravity & Unidentified Mystery warnings.
   ",
@@ -636,13 +636,27 @@
         "weight": 0.9,
         "min": {
           "Mutate": "ByMissionType",
-          "Default": 75,
+          "Default": 90,
+          "Mining": 75,
+          "Egg": 75,
+          "Elimination": 75,
+          "Escort": 75,
+          "PE": 75,
+          "Sabotage": 75,
+          "Salvage":75,
           "Refinery": 90,
           "DeepScan": 90
         },
         "max": {
           "Mutate": "ByMissionType",
-          "Default": 90,
+          "Default": 110,
+          "Mining": 90,
+          "Egg": 90,
+          "Elimination": 90,
+          "Escort": 90,
+          "PE": 90,
+          "Sabotage": 90,
+          "Salvage": 90,
           "Refinery": 110,
           "DeepScan": 110
         }
@@ -651,13 +665,27 @@
         "weight": 0.1,
         "min": {
           "Mutate": "ByMissionType",
-          "Default": 90,
+          "Default": 110,
+          "Mining": 90,
+          "Egg": 90,
+          "Elimination": 90,
+          "Escort": 90,
+          "PE": 90,
+          "Sabotage": 90,
+          "Salvage": 90,
           "Refinery": 110,
           "DeepScan": 110
         },
         "max": {
           "Mutate": "ByMissionType",
-          "Default": 110,
+          "Default": 140,
+          "Mining": 110,
+          "Egg": 110,
+          "Elimination": 110,
+          "Escort": 110,
+          "PE": 110,
+          "Sabotage": 110,
+          "Salvage": 110,
           "Refinery": 140,
           "DeepScan": 140
         }
@@ -668,13 +696,27 @@
         "weight": 0.667,
         "min": {
           "Mutate": "ByMissionType",
-          "Default": 100,
+          "Default": 120,
+          "Mining": 100,
+          "Egg": 100,
+          "Elimination": 100,
+          "Escort": 100,
+          "PE": 100,
+          "Sabotage": 100,
+          "Salvage": 100,
           "Refinery": 120,
           "DeepScan": 120
         },
         "max": {
           "Mutate": "ByMissionType",
-          "Default": 100,
+          "Default": 120,
+          "Mining": 100,
+          "Egg": 100,
+          "Elimination": 100,
+          "Escort": 100,
+          "PE": 100,
+          "Sabotage": 100,
+          "Salvage": 100,
           "Refinery": 120,
           "DeepScan": 120
         }
@@ -683,13 +725,27 @@
         "weight": 0.333,
         "min": {
           "Mutate": "ByMissionType",
-          "Default": 130,
+          "Default": 150,
+          "Mining": 130,
+          "Egg": 130,
+          "Elimination": 130,
+          "Escort": 130,
+          "PE": 130,
+          "Sabotage": 130,
+          "Salvage": 130,
           "Refinery": 150,
           "DeepScan": 150
         },
         "max": {
           "Mutate": "ByMissionType",
-          "Default": 150,
+          "Default": 180,
+          "Mining": 150,
+          "Egg": 150,
+          "Elimination": 150,
+          "Escort": 150,
+          "PE": 150,
+          "Sabotage": 150,
+          "Salvage": 150,
           "Refinery": 180,
           "DeepScan": 180
         }
@@ -700,30 +756,58 @@
         "weight": 0.25,
         "min": {
           "Mutate": "ByMissionType",
-          "Default": 2000,
-          "Refinery": 2200,
-          "DeepScan": 2200
+          "Default": 2300,
+          "Mining": 2000,
+          "Egg": 2000,
+          "Elimination": 2000,
+          "Escort": 2000,
+          "PE": 2000,
+          "Sabotage": 2000,
+          "Salvage": 2000,
+          "Refinery": 2300,
+          "DeepScan": 2300
         },
         "max": {
           "Mutate": "ByMissionType",
-          "Default": 2000,
-          "Refinery": 2200,
-          "DeepScan": 2200
+          "Default": 2300,
+          "Mining": 2000,
+          "Egg": 2000,
+          "Elimination": 2000,
+          "Escort": 2000,
+          "PE": 2000,
+          "Sabotage": 2000,
+          "Salvage": 2000,
+          "Refinery": 2300,
+          "DeepScan": 2300
         }
       },
       {
         "weight": 0.75,
         "min": {
           "Mutate": "ByMissionType",
-          "Default": 800,
-          "Refinery": 880,
-          "DeepScan": 880
+          "Default": 920,
+          "Mining": 800,
+          "Egg": 800,
+          "Elimination": 800,
+          "Escort": 800,
+          "PE": 800,
+          "Sabotage": 800,
+          "Salvage": 800,
+          "Refinery": 920,
+          "DeepScan": 920
         },
         "max": {
           "Mutate": "ByMissionType",
-          "Default": 900,
-          "Refinery": 990,
-          "DeepScan": 990
+          "Default": 1035,
+          "Mining": 900,
+          "Egg": 900,
+          "Elimination": 900,
+          "Escort": 900,
+          "PE": 900,
+          "Sabotage": 900,
+          "Salvage": 900,
+          "Refinery": 1035,
+          "DeepScan": 1035
         }
       }
     ],
